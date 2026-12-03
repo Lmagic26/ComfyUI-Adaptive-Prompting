@@ -63,9 +63,7 @@ Adaptive Prompt ── LORA_NAME ─┘
 
 示例选用的 LoRA 为 `4B美妆精修.safetensors`，本机不存在时替换为自己的即可。首次打开时若节点显示「未注册」，点击「编辑 LoRA 提示词」注册后即生效。
 
-在 ComfyUI 0.42.5 + Flux2-klein-4B 上，以 1 步、512×512 跑通过完整链路（UNET/CLIP/VAE → 主 LoRA → Adaptive Prompt → 采样 → VAE 解码 → SaveImage），输出正常。下图为示例文件默认 4 步的输出：
-
-![示例输出](examples/adaptive_prompt_example_preview.png)
+在 ComfyUI 0.42.5 + Flux2-klein-4B 上，以 1 步、512×512 跑通过完整链路（UNET/CLIP/VAE → 主 LoRA → Adaptive Prompt → 采样 → VAE 解码 → SaveImage），输出正常。
 
 ## 参数
 
@@ -193,8 +191,7 @@ ComfyUI-Adaptive-Prompting/
 ├── js/
 │   └── adaptive_prompt.js   # 状态标记、只读触发词、编辑弹窗
 ├── examples/
-│   ├── adaptive_prompt_example.json          # 可直接加载的示例工作流
-│   └── adaptive_prompt_example_preview.png   # 示例输出预览
+│   └── adaptive_prompt_example.json   # 可直接加载的示例工作流
 └── README.md
 ```
 
